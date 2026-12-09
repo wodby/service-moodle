@@ -13,8 +13,8 @@ labels:
 options:
 - version: '5.3'
   default: true
-  tag: 5.3-r9
-  digest: sha256:fc9648c7b4fdcb943d550a3612690197c353e3b722a4d070b66112a871bf0883
+  tag: 5.3-r10
+  digest: sha256:cd86e771d1c7a7ba62f444e92a38c99769d59a3813d9e55cace6bf9db0a7c2ad
   eol: '2029-10-01T00:00:00+00:00'
 
 endpoints:
